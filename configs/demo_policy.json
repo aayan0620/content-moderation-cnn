@@ -1,0 +1,7 @@
+{
+  "_comment": "Demo policy for the Fashion-MNIST stand-in model. It pretends a platform bans footwear and wants humans to review shirts, so all three actions can be exercised. Replace the labels with your own classes (e.g. explicit, violence) when you train on a real moderation dataset.",
+  "remove": ["sandal", "sneaker", "ankle_boot"],
+  "review": ["shirt"],
+  "remove_threshold": 0.90,
+  "review_threshold": 0.50
+}

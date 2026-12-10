@@ -1,0 +1,7 @@
+{
+  "_comment": "Example for a model trained with --source folder on data/train/{safe,suggestive,explicit,violence}/",
+  "remove": ["explicit", "violence"],
+  "review": ["suggestive"],
+  "remove_threshold": 0.90,
+  "review_threshold": 0.40
+}
