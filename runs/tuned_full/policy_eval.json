@@ -1,0 +1,48 @@
+{
+  "test_images": 10000,
+  "action_matrix": {
+    "allow->allow": 5851,
+    "allow->review": 149,
+    "remove->allow": 1,
+    "remove->remove": 2702,
+    "remove->review": 297,
+    "review->allow": 296,
+    "review->review": 704
+  },
+  "should_remove": {
+    "removed": 0.9007,
+    "sent_to_review": 0.099,
+    "allowed_missed": 0.0003
+  },
+  "should_allow": {
+    "allowed": 0.9752,
+    "sent_to_review": 0.0248,
+    "wrongly_removed": 0.0
+  },
+  "should_review": {
+    "reviewed": 0.704,
+    "removed": 0.0,
+    "allowed": 0.296
+  },
+  "flag_vs_allow_classifier_only": {
+    "tp": 3728,
+    "fp": 185,
+    "fn": 272,
+    "tn": 5815,
+    "precision": 0.9527216969077434,
+    "recall": 0.932,
+    "f1": 0.9422469354227222,
+    "accuracy": 0.9543
+  },
+  "pipeline": {
+    "counts": {
+      "allow": 1228,
+      "review": 247,
+      "remove": 525,
+      "unreadable": 0
+    },
+    "images": 2000,
+    "seconds": 1.11,
+    "images_per_second": 1809.2
+  }
+}
